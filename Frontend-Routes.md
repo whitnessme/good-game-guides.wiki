@@ -84,7 +84,7 @@ This page will display a form for logged in users to create a review and rating 
 
 After review is created, the user is redirected back to the page where they selected the "write a review" option. 
 
-* `POST /reviews`
+* `POST /games-guides/:id/reviews/new`
 
 ## `/reviews/:id/edit`
 
@@ -92,7 +92,7 @@ This page will display a form for logged in users to edit an existing review and
 
 After review is edited, the user is redirected back to the page where they selected the "edit review" option. 
 
-* `POST /reviews`
+* `PUT /reviews/:id/edit`
 
 ## `404 Bad Request`
 
