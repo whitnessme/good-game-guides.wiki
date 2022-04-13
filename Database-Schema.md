@@ -34,12 +34,12 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| rating        | integer    | not null              |
-| reviewText    | text      | not null              |
+| rating        | integer   | not null              |
+| reviewText    | text      |                       |
 | userId        | integer   | not null, foreign key |
 | gameGuideId   | integer   | not null, foreign key |
-| createdAt   | datetime  | not null                |
-| updatedAt    | datetime  | not null              |
+| createdAt     | datetime  | not null              |
+| updatedAt     | datetime  | not null              |
 
 * `userId` references `Users` table
 * `gameGuideId` references `GameGuides` table
